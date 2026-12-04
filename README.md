@@ -2,6 +2,10 @@
 
 Rename Markdown notes from their content with the existing automatic or optional review workflow.
 
+## Preparing version 5.0.78
+
+Preserves useful rename error details without repeating reports for the same failure. Local build and tests passed. Community publication is pending.
+
 ## Use
 
 Install or update the plugin through Obsidian Community plugins, enable it, and open its settings. Use the existing plugin commands for the selected note, text or files. Existing preferences and local recovery records are retained.
@@ -20,7 +24,7 @@ Account requests send authentication and billing information to Constance. Passw
 
 Uncertain older billing records are retained and are never replayed as new v2 charges. Connect the original account and contact support if an earlier operation needs recovery.
 
-## Release 5.0.75
+## Earlier release 5.0.75
 
 Improves rename review, eligibility, and undo. Skips stale reviewed renames. [Release on GitHub](https://github.com/tutivsoft-com/Denali-AI-Renamer-and-Front-Matter-Obsidian/releases/tag/5.0.75).
 
