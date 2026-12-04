@@ -2,9 +2,9 @@
 
 Rename Markdown notes from their content with the existing automatic or optional review workflow.
 
-## Preparing version 5.0.78
+## Release 5.0.78
 
-Preserves useful rename error details without repeating reports for the same failure. Local build and tests passed. Community publication is pending.
+Preserves useful rename error details without repeating reports for the same failure. Local build and tests passed. [Published on GitHub](https://github.com/tutivsoft-com/Denali-AI-Renamer-and-Front-Matter-Obsidian/releases/tag/5.0.78) and confirmed in Obsidian Community on 4 December 2026.
 
 ## Use
 
