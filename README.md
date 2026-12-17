@@ -8,7 +8,11 @@ Preserves useful rename error details without repeating reports for the same fai
 
 ## Use
 
-Install or update the plugin through Obsidian Community plugins, enable it, and open its settings. Use the existing plugin commands for the selected note, text or files. Existing preferences and local recovery records are retained.
+Enable Denali in Obsidian Community plugins and connect your account in settings. Open a Markdown note and run **Open renaming options for current note** to request a suggestion and review the destination. Denali uses the note body even when you select text in the editor. Edit the suggestion and choose **Rename**, or choose **Cancel** to leave the note unchanged.
+
+**Rename current note** applies changes directly unless review is enabled. Turn on **Review before applying** before running a folder or multi-selection rename if you want to approve or skip each suggestion. **Show last rename result** summarizes the operation. **Undo last rename** restores the latest successful rename in this session. It does not reverse a whole batch or refund credits.
+
+In 5.0.78, automatic renaming on creation only starts for filenames matching an **Untitled keywords** prefix, even with **Only rename untitled notes** off. See the [offline checks and screenshots](docs/ui-verification/2026-12-17-5.0.78/README.md).
 
 ## Account and billing
 
@@ -36,4 +40,4 @@ Requires Obsidian 1.5.0 or later. [GitHub releases](https://github.com/tutivsoft
 
 ## Support
 
-Use the plugin's Help or Open documentation command and the support links in its manifest. For a billing problem, retain the original purchase or operation identity and use the account portal. Do not share passwords or session tokens.
+Choose **Open Help** in settings or run **Open documentation**. For a billing problem, retain the original purchase or operation identity and use the account portal. Do not share passwords or session tokens.
